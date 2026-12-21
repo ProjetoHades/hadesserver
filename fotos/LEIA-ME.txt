@@ -1,0 +1,6 @@
+Coloque aqui as fotos do servidor (PNG, JPG ou GIF).
+
+Link para usar no jogo:
+https://raw.githubusercontent.com/ProjetoHades/hadesserver/main/fotos/NOME-DA-FOTO.png
+
+No jogo: olhe para as molduras e use /foto <link>
